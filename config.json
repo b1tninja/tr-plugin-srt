@@ -1,0 +1,18 @@
+{
+  "plugins": [
+    {
+      "name": "SRT (Whisper)",
+      "library": "libtr_plugin_srt.so",
+      "openai_api_key": "REPLACE_ME",
+      "openai_base_url": "https://api.openai.com/v1",
+      "openai_model": "ctranslate2-4you/whisper-large-v3-ct2-float16",
+      "openai_language": "en",
+      "trunk_server_base_url": "http://localhost:3000",
+      "trunk_server_api_key": "SYSTEM_UPLOAD_KEY_FOR_SHORTNAME",
+      "queue_max": 512,
+      "transcribe_concurrency": 32,
+      "retry_max": 16
+    }
+  ]
+}
+

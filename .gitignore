@@ -1,0 +1,66 @@
+# CMake
+build/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Testing/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+*.ninja
+.ninja_*
+build.ninja
+rules.ninja
+compile_commands.json
+CMakeUserPresets.json
+CTestTestfile.cmake
+
+# Visual Studio / MSVC
+.vs/
+*.suo
+*.sdf
+*.opensdf
+*.user
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.obj
+*.ilk
+*.ipdb
+*.iobj
+*.opendb
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Arch Linux (makepkg)
+*.pkg.tar
+*.pkg.tar.*
+makepkg.lto.db
+
+# Editor / tool
+*.swp
+*~
+.idea/
+
+# Local-only (optional)
+.env
+.env.local
+
+# Cursor
+.cursor/
+
+src/
+pkg/
